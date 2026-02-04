@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mapa de Sítios</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <div id="sidebar">
+    <button id="closeBtn" onclick="closeSidebar()">✕</button>
+
+    <h2 id="siteTitle"></h2>
+
+    <p><strong>Localização:</strong> <span id="siteLocation"></span></p>
+    <p><strong>Características:</strong> <span id="sitecaracteristicas"></span></p>
+    <p><strong>Solo:</strong> <span id="siteSoil"></span></p>
+    <p><strong>Riscos:</strong> <span id="siteRisks"></span></p>
+    <p><strong>Responsável:</strong> <span id="siteResponsável"></span></p>
+  </div>
+
+  <!-- MAP -->
+  <div id="map"></div>
+
+  <!-- PapaParse (OBRIGATÓRIO antes do script.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+  <!-- SEU SCRIPT -->
+  <script src="script.js"></script>
+
+  <!-- Google Maps (SEMPRE por último) -->
+  <script
+    async
+    defer
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDCBwaOAZdg6KYmFYHPvhErAbxb_hKTCyM&callback=initMap">
+  </script>
+
+</body>
+</html>
+
